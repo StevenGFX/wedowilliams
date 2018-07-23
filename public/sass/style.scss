@@ -151,7 +151,11 @@ h1, h2, h3, h4, h5, h6 {
   background: $brand-selection-color;
 }
 
-
+.navbar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
 
 #qbootstrap-header {
 	// position: relative;
