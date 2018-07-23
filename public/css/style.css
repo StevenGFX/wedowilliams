@@ -29,7 +29,7 @@ body {
   font-size: 23px;
   line-height: 1.8;
   color: #777777;
-  color: #7f7f7f;
+  color: #000000;
   background: #ffffff;
   height: 100%;
   position: relative; }
@@ -1029,6 +1029,8 @@ h1, h2, h3, h4, h5, h6 {
       padding: 0; }
     #qbootstrap-started .section-heading.colored .svg {
       fill: #fff; }
+    #qbootstrap-started .section-heading p {
+      color: #ffffff; }
   #qbootstrap-started .overlay {
     position: absolute;
     top: 0;
