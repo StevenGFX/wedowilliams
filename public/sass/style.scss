@@ -6,14 +6,16 @@
 	font-style: normal;
 }
 
-.your-style {
-	font-family: 'DKPisang';
+@font-face {
+	font-family: 'Daydreamer';
+	src: url('../fonts/daydreamer/Daydreamer.woff2') format('woff2'),
+	url('../fonts/daydreamer/Daydreamer.woff') format('woff');
 	font-weight: normal;
 	font-style: normal;
 }
 
 $font-primary: 'DKPisang', sans-serif;
-$font-secondary: 'Clicker Script', cursive;
+$font-secondary: 'Daydreamer', cursive;
 
 // Overrides
 $grid-gutter-width: 40px !default;

@@ -4,8 +4,9 @@
   font-weight: normal;
   font-style: normal; }
 
-.your-style {
-  font-family: 'DKPisang';
+@font-face {
+  font-family: 'Daydreamer';
+  src: url("../fonts/daydreamer/Daydreamer.woff2") format("woff2"), url("../fonts/daydreamer/Daydreamer.woff") format("woff");
   font-weight: normal;
   font-style: normal; }
 
@@ -48,7 +49,7 @@ p {
 
 h1, h2, h3, h4, h5, h6 {
   color: #000;
-  font-family: "Clicker Script", cursive;
+  font-family: "Daydreamer", cursive;
   font-weight: 400; }
 
 ::-webkit-selection {
@@ -163,7 +164,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 34px;
     padding-left: 0;
     color: #fff;
-    font-family: "Clicker Script", cursive; }
+    font-family: "Daydreamer", cursive; }
   #qbootstrap-header.navbar-fixed-top {
     position: fixed !important;
     background: #fff;
@@ -528,7 +529,7 @@ h1, h2, h3, h4, h5, h6 {
 
 #qbootstrap-couple h3 {
   font-size: 34px;
-  font-family: "Clicker Script", cursive;
+  font-family: "Daydreamer", cursive;
   color: #B3B3DB; }
   @media screen and (max-width: 768px) {
     #qbootstrap-couple h3 {
@@ -595,7 +596,7 @@ h1, h2, h3, h4, h5, h6 {
     #qbootstrap-countdown .countdown span {
       margin: 0 30px;
       display: inline-block;
-      font-family: "Clicker Script", cursive; }
+      font-family: "Daydreamer", cursive; }
     #qbootstrap-countdown .countdown small {
       display: block;
       font-size: 14px;
@@ -908,7 +909,7 @@ h1, h2, h3, h4, h5, h6 {
       position: relative;
       padding: 0;
       font-size: 30px;
-      font-family: "Clicker Script", cursive;
+      font-family: "Daydreamer", cursive;
       font-style: italic; }
   #qbootstrap-testimonials .arrow-thumb {
     position: absolute;
@@ -942,7 +943,7 @@ h1, h2, h3, h4, h5, h6 {
       margin: 0 auto; } }
 
 .groom-men h3 {
-  font-family: "Clicker Script", cursive;
+  font-family: "Daydreamer", cursive;
   font-size: 28px; }
 
 .wedding-events {
