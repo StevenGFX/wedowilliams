@@ -23,8 +23,8 @@
       <file leaf-file-name="index.html" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/public/index.html">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="385">
-              <caret line="368" selection-start-line="368" selection-end-line="368" />
+            <state relative-caret-position="252">
+              <caret line="81" column="82" lean-forward="true" selection-start-line="81" selection-start-column="82" selection-end-line="81" selection-end-column="82" />
             </state>
           </provider>
         </entry>
@@ -177,7 +177,7 @@
       <workItem from="1529386707082" duration="554000" />
       <workItem from="1530547321522" duration="89000" />
       <workItem from="1531315936981" duration="24000" />
-      <workItem from="1532305227405" duration="4757000" />
+      <workItem from="1532305227405" duration="6149000" />
     </task>
     <task id="LOCAL-00001" summary="new font">
       <created>1532307406598</created>
@@ -190,7 +190,7 @@
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="9274000" />
+    <option name="totallyTimeSpent" value="10666000" />
   </component>
   <component name="TodoView">
     <todo-panel id="selected-file">
@@ -288,8 +288,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/public/index.html">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="385">
-          <caret line="368" selection-start-line="368" selection-end-line="368" />
+        <state relative-caret-position="252">
+          <caret line="81" column="82" lean-forward="true" selection-start-line="81" selection-start-column="82" selection-end-line="81" selection-end-column="82" />
         </state>
       </provider>
     </entry>
