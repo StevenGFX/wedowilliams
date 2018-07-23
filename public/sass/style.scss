@@ -110,7 +110,8 @@ $form-group-margin-bottom:       30px !default;
 body {
 	font-family: $font-primary;
 	font-weight: 400;
-	font-size: 18px;
+	font-size: 30px;
+	letter-spacing: 3px;
 	line-height: 1.8;
 	color: lighten($brand-darker, 20%);
 	color: #7f7f7f;
