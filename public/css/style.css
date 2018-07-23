@@ -237,7 +237,7 @@ h1, h2, h3, h4, h5, h6 {
     color: #B3B3DB;
     display: block;
     padding-bottom: 20px;
-    line-height: 1.5; }
+    line-height: 1; }
     @media screen and (max-width: 768px) {
       .section-heading h2 {
         font-size: 50px; } }
@@ -265,7 +265,7 @@ h1, h2, h3, h4, h5, h6 {
 #qbootstrap-gallery,
 #qbootstrap-testimonials,
 #qbootstrap-press {
-  padding: 7em 0; }
+  padding: 2em 0; }
   @media screen and (max-width: 480px) {
     #qbootstrap-couple,
     #qbootstrap-countdown,
@@ -619,7 +619,7 @@ h1, h2, h3, h4, h5, h6 {
       left: 10px;
       right: 10px;
       content: '';
-      background: #f4f3e2;
+      background: #f6f6ff;
       z-index: -1; }
   .couple.bride {
     position: relative;
@@ -723,7 +723,7 @@ h1, h2, h3, h4, h5, h6 {
         left: 10px;
         right: 10px;
         content: '';
-        background: #f4f3e2;
+        background: #f6f6ff;
         z-index: -1; }
         .timeline > li > .timeline-panel .overlay.overlay-2 {
           background: #fef6f8; }
@@ -968,7 +968,7 @@ h1, h2, h3, h4, h5, h6 {
       left: 10px;
       right: 10px;
       content: '';
-      background: #f4f3e2;
+      background: #f6f6ff;
       z-index: -1; }
     .wedding-events .desc h3 {
       font-size: 40px;
@@ -1063,7 +1063,7 @@ h1, h2, h3, h4, h5, h6 {
     border: none !important;
     background: #B3B3DB;
     color: #fff;
-    font-size: 16px;
+    font-size: 32px;
     text-transform: uppercase;
     font-weight: 400;
     padding-left: 50px;
@@ -1358,7 +1358,7 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%; } }
 
 .row-bottom-padded-lg {
-  padding-bottom: 7em; }
+  padding-bottom: 1em; }
   @media screen and (max-width: 768px) {
     .row-bottom-padded-lg {
       padding-bottom: 2em; } }
