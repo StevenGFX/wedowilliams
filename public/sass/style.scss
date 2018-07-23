@@ -78,6 +78,14 @@ $form-group-margin-bottom:       30px !default;
 	font-style: normal;
 }
 
+@mixin DKPisang() {
+	font-family: 'DKPisang';
+	letter-spacing: 3px;
+	font-weight: normal;
+	font-style: normal;
+	font-size: 30px;
+}
+
 @mixin icomoon() {
 
 	font-family: 'icomoon';
@@ -112,8 +120,7 @@ $form-group-margin-bottom:       30px !default;
 body {
 	font-family: $font-primary;
 	font-weight: 400;
-	font-size: 30px;
-	letter-spacing: 3px;
+	font-size: 18px;
 	line-height: 1.8;
 	color: lighten($brand-darker, 20%);
 	color: #7f7f7f;
