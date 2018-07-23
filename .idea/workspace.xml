@@ -25,14 +25,15 @@
       <file leaf-file-name="index.html" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/public/index.html">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="489">
-              <caret line="344" column="63" lean-forward="true" selection-start-line="344" selection-start-column="63" selection-end-line="344" selection-end-column="63" />
+            <state relative-caret-position="1683">
+              <caret line="186" column="30" lean-forward="true" selection-start-line="186" selection-start-column="30" selection-end-line="186" selection-end-column="30" />
               <folding>
                 <element signature="e#4437#4444#0" expanded="true" />
                 <element signature="n#style#0;n#div#2;n#body#0;n#html#0;n#!!top" expanded="true" />
                 <element signature="e#6453#6458#0" expanded="true" />
                 <element signature="n#style#0;n#div#4;n#body#0;n#html#0;n#!!top" expanded="true" />
                 <element signature="n#style#0;n#div#0;n#div#0;n#div#0;n#div#1;n#div#0;n#div#5;n#body#0;n#html#0;n#!!top" expanded="true" />
+                <element signature="n#style#0;n#div#6;n#body#0;n#html#0;n#!!top" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -41,8 +42,8 @@
       <file leaf-file-name="style.scss" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/public/sass/style.scss">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="-10103">
-              <caret line="1252" column="32" lean-forward="true" selection-start-line="1252" selection-start-column="32" selection-end-line="1252" selection-end-column="32" />
+            <state relative-caret-position="-501">
+              <caret line="1725" column="9" selection-start-line="1725" selection-start-column="9" selection-end-line="1725" selection-end-column="9" />
             </state>
           </provider>
         </entry>
@@ -60,15 +61,19 @@
       <find>qbootstrap-bg</find>
       <find>rsvp</find>
       <find>verticalOffset</find>
-      <find>Free HTML5 Bootstrap Template by QBootstrap.com</find>
+      <find />
       <find>navbar</find>
       <find>icomoon</find>
       <find>qbootstrap-started</find>
-      <find>btn</find>
       <find>7em</find>
       <find>section</find>
       <find>line</find>
       <find>#f4f3e2</find>
+      <find>btn</find>
+      <find>btn-sm</find>
+      <find>section-head</find>
+      <find>padding</find>
+      <find>helpers</find>
     </findStrings>
     <dirStrings>
       <dir>C:\Users\me\sites\wedding\sass\bootstrap</dir>
@@ -95,7 +100,7 @@
     <detection-done>true</detection-done>
     <sorting>DEFINITION_ORDER</sorting>
   </component>
-  <component name="ProjectFrameBounds">
+  <component name="ProjectFrameBounds" extendedState="7">
     <option name="x" value="22" />
     <option name="y" value="193" />
     <option name="width" value="2196" />
@@ -200,7 +205,7 @@
       <workItem from="1529386707082" duration="554000" />
       <workItem from="1530547321522" duration="89000" />
       <workItem from="1531315936981" duration="24000" />
-      <workItem from="1532305227405" duration="12735000" />
+      <workItem from="1532305227405" duration="19244000" />
     </task>
     <task id="LOCAL-00001" summary="new font">
       <created>1532307406598</created>
@@ -213,7 +218,7 @@
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="17252000" />
+    <option name="totallyTimeSpent" value="23761000" />
   </component>
   <component name="TodoView">
     <todo-panel id="selected-file">
@@ -225,7 +230,7 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="10" y="86" width="976" height="832" extended-state="0" />
+    <frame x="-6" y="-6" width="1719" height="942" extended-state="6" />
     <editor active="true" />
     <layout>
       <window_info anchor="right" id="Key Promoter X" order="3" />
@@ -293,6 +298,7 @@
             <element signature="e#6453#6458#0" expanded="true" />
             <element signature="n#style#0;n#div#4;n#body#0;n#html#0;n#!!top" expanded="true" />
             <element signature="n#style#0;n#div#0;n#div#0;n#div#0;n#div#1;n#div#0;n#div#5;n#body#0;n#html#0;n#!!top" expanded="true" />
+            <element signature="n#style#0;n#div#6;n#body#0;n#html#0;n#!!top" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -336,21 +342,22 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/public/sass/style.scss">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="-10103">
-          <caret line="1252" column="32" lean-forward="true" selection-start-line="1252" selection-start-column="32" selection-end-line="1252" selection-end-column="32" />
+        <state relative-caret-position="-501">
+          <caret line="1725" column="9" selection-start-line="1725" selection-start-column="9" selection-end-line="1725" selection-end-column="9" />
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/public/index.html">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="489">
-          <caret line="344" column="63" lean-forward="true" selection-start-line="344" selection-start-column="63" selection-end-line="344" selection-end-column="63" />
+        <state relative-caret-position="1683">
+          <caret line="186" column="30" lean-forward="true" selection-start-line="186" selection-start-column="30" selection-end-line="186" selection-end-column="30" />
           <folding>
             <element signature="e#4437#4444#0" expanded="true" />
             <element signature="n#style#0;n#div#2;n#body#0;n#html#0;n#!!top" expanded="true" />
             <element signature="e#6453#6458#0" expanded="true" />
             <element signature="n#style#0;n#div#4;n#body#0;n#html#0;n#!!top" expanded="true" />
             <element signature="n#style#0;n#div#0;n#div#0;n#div#0;n#div#1;n#div#0;n#div#5;n#body#0;n#html#0;n#!!top" expanded="true" />
+            <element signature="n#style#0;n#div#6;n#body#0;n#html#0;n#!!top" expanded="true" />
           </folding>
         </state>
       </provider>

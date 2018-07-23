@@ -26,21 +26,23 @@
 body {
   font-family: "DKPisang", sans-serif;
   font-weight: 400;
-  font-size: 18px;
+  font-size: 23px;
   line-height: 1.8;
   color: #777777;
   color: #7f7f7f;
   background: #ffffff;
   height: 100%;
   position: relative; }
+  body p {
+    letter-spacing: 1px; }
 
 a {
-  color: #B3B3DB;
+  color: #9898C0;
   -webkit-transition: 0.5s;
   -o-transition: 0.5s;
   transition: 0.5s; }
   a:hover, a:active, a:focus {
-    color: #B3B3DB;
+    color: #9898C0;
     outline: none; }
 
 p {
@@ -74,6 +76,9 @@ h1, h2, h3, h4, h5, h6 {
   -ms-flex-pack: center;
   justify-content: center; }
 
+.btn.btn-primary {
+  font-size: 26px; }
+
 #qbootstrap-header {
   position: absolute;
   z-index: 99;
@@ -90,20 +95,20 @@ h1, h2, h3, h4, h5, h6 {
       -ms-box-shadow: 0 0 9px 0 rgba(0, 0, 0, 0.1);
       box-shadow: 0 0 9px 0 rgba(0, 0, 0, 0.1); }
       #qbootstrap-header .navbar-brand {
-        color: #B3B3DB !important; }
+        color: #9898C0 !important; }
       #qbootstrap-header #navbar li a {
         color: rgba(0, 0, 0, 0.5) !important;
         -webkit-transition: 0.3s;
         -o-transition: 0.3s;
         transition: 0.3s; }
         #qbootstrap-header #navbar li a:hover {
-          color: #B3B3DB !important; }
+          color: #9898C0 !important; }
         #qbootstrap-header #navbar li a span:before {
           background: transparent !important; }
       #qbootstrap-header #navbar li.active a {
         background: transparent;
         background: none;
-        color: #B3B3DB !important; }
+        color: #9898C0 !important; }
         #qbootstrap-header #navbar li.active a span:before {
           visibility: visible;
           -webkit-transform: scaleX(1);
@@ -127,7 +132,7 @@ h1, h2, h3, h4, h5, h6 {
         height: 2px;
         bottom: 0;
         left: 0;
-        background-color: #B3B3DB;
+        background-color: #9898C0;
         visibility: hidden;
         -webkit-transform: scaleX(0);
         -moz-transform: scaleX(0);
@@ -174,18 +179,18 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: 0px;
     top: 0; }
     #qbootstrap-header.navbar-fixed-top .navbar-brand {
-      color: #B3B3DB; }
+      color: #9898C0; }
     #qbootstrap-header.navbar-fixed-top #navbar li a {
       color: rgba(0, 0, 0, 0.5);
       -webkit-transition: 0.3s;
       -o-transition: 0.3s;
       transition: 0.3s; }
       #qbootstrap-header.navbar-fixed-top #navbar li a:hover {
-        color: #B3B3DB; }
+        color: #9898C0; }
     #qbootstrap-header.navbar-fixed-top #navbar li.active a {
       background: transparent;
       background: none;
-      color: #B3B3DB; }
+      color: #9898C0; }
       #qbootstrap-header.navbar-fixed-top #navbar li.active a span:before {
         visibility: visible;
         -webkit-transform: scaleX(1);
@@ -209,7 +214,7 @@ h1, h2, h3, h4, h5, h6 {
       letter-spacing: 2px;
       color: #adadad; }
       #qbootstrap-header .navbar-default .brand-slogan em {
-        color: #B3B3DB;
+        color: #9898C0;
         font-style: normal; }
   #qbootstrap-header a {
     -webkit-transition: 0s;
@@ -219,8 +224,8 @@ h1, h2, h3, h4, h5, h6 {
 .section-heading {
   float: left;
   width: 100%;
-  padding-bottom: 50px;
-  margin-bottom: 50px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
   clear: both; }
   .section-heading.svg-sm-2 .svg {
     height: 150px;
@@ -231,10 +236,10 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: -80px;
     padding: 0; }
   .section-heading.colored .svg {
-    fill: #B3B3DB; }
+    fill: #9898C0; }
   .section-heading h2 {
     font-size: 80px;
-    color: #B3B3DB;
+    color: #9898C0;
     display: block;
     padding-bottom: 20px;
     line-height: 1; }
@@ -434,7 +439,7 @@ h1, h2, h3, h4, h5, h6 {
         cursor: pointer; }
         #qbootstrap-slider-hero .flexslider .flex-control-nav li a.flex-active {
           cursor: pointer;
-          background: #b3b3db; }
+          background: #9898c0; }
     #qbootstrap-slider-hero .flexslider .flex-direction-nav {
       display: none; }
     #qbootstrap-slider-hero .flexslider .slider-text {
@@ -514,7 +519,7 @@ h1, h2, h3, h4, h5, h6 {
           text-transform: uppercase;
           letter-spacing: 2px; }
           #qbootstrap-slider-hero .flexslider .slider-text > .slider-text-inner .btn:hover {
-            background: #B3B3DB !important;
+            background: #9898C0 !important;
             -webkit-box-shadow: 0px 14px 30px -15px rgba(0, 0, 0, 0.75) !important;
             -moz-box-shadow: 0px 14px 30px -15px rgba(0, 0, 0, 0.75) !important;
             box-shadow: 0px 14px 30px -15px rgba(0, 0, 0, 0.75) !important; }
@@ -529,28 +534,28 @@ h1, h2, h3, h4, h5, h6 {
 #qbootstrap-couple h3 {
   font-size: 34px;
   font-family: "Daydreamer", cursive;
-  color: #B3B3DB; }
+  color: #9898C0; }
   @media screen and (max-width: 768px) {
     #qbootstrap-couple h3 {
       font-size: 35px; } }
 
 #qbootstrap-couple span {
-  color: #B3B3DB;
+  color: #9898C0;
   letter-spacing: 10px;
   text-transform: uppercase;
   font-size: 14px;
-  border: 1px solid rgba(179, 179, 219, 0.3);
+  border: 1px solid rgba(152, 152, 192, 0.3);
   padding: 2px 5px; }
 
 #qbootstrap-couple .amp-center {
   font-size: 60px;
   margin-top: 100%;
-  color: #b3b3db; }
+  color: #9898c0; }
   @media screen and (max-width: 768px) {
     #qbootstrap-couple .amp-center {
       font-size: 40px; } }
   #qbootstrap-couple .amp-center .colored .svg {
-    fill: #B3B3DB; }
+    fill: #9898C0; }
 
 .qbootstrap-bg {
   background-size: cover;
@@ -598,7 +603,7 @@ h1, h2, h3, h4, h5, h6 {
       font-family: "Daydreamer", cursive; }
     #qbootstrap-countdown .countdown small {
       display: block;
-      font-size: 14px;
+      font-size: 20px;
       font-family: "DKPisang", sans-serif;
       letter-spacing: 10px;
       text-transform: uppercase; }
@@ -646,7 +651,7 @@ h1, h2, h3, h4, h5, h6 {
   .couple .desc {
     z-index: 1; }
     .couple .desc h2 {
-      color: #B3B3DB;
+      color: #9898C0;
       font-size: 40px;
       margin-bottom: 30px; }
 
@@ -660,7 +665,7 @@ h1, h2, h3, h4, h5, h6 {
     position: absolute;
     content: " ";
     width: 1px;
-    border-right: 1px dashed rgba(179, 179, 219, 0.8);
+    border-right: 1px dashed rgba(152, 152, 192, 0.8);
     left: 50%;
     margin-left: 0px; }
     @media screen and (max-width: 768px) {
@@ -769,7 +774,7 @@ h1, h2, h3, h4, h5, h6 {
 .timeline-title {
   margin-top: 0;
   font-size: 34px;
-  color: #B3B3DB;
+  color: #9898C0;
   margin-bottom: 30px; }
 
 .date {
@@ -816,7 +821,7 @@ h1, h2, h3, h4, h5, h6 {
   background-repeat: no-repeat; }
 
 #qbootstrap-testimonials {
-  background: #B3B3DB;
+  background: #9898C0;
   z-index: 0; }
   #qbootstrap-testimonials .overlay {
     position: absolute !important;
@@ -879,7 +884,7 @@ h1, h2, h3, h4, h5, h6 {
         width: 56px;
         height: 56px;
         margin-top: -30px;
-        background: #B3B3DB;
+        background: #9898C0;
         -webkit-border-radius: 50%;
         -moz-border-radius: 50%;
         -ms-border-radius: 50%;
@@ -972,7 +977,7 @@ h1, h2, h3, h4, h5, h6 {
       z-index: -1; }
     .wedding-events .desc h3 {
       font-size: 40px;
-      color: #B3B3DB;
+      color: #9898C0;
       display: block;
       margin-bottom: 40px; }
     .wedding-events .desc .date {
@@ -994,7 +999,7 @@ h1, h2, h3, h4, h5, h6 {
       .wedding-events .desc .icon i {
         color: #fff;
         padding: 15px;
-        background: #B3B3DB;
+        background: #9898C0;
         -webkit-border-radius: 50%;
         -moz-border-radius: 50%;
         -ms-border-radius: 50%;
@@ -1061,9 +1066,9 @@ h1, h2, h3, h4, h5, h6 {
   #qbootstrap-started .btn {
     height: 54px;
     border: none !important;
-    background: #B3B3DB;
+    background: #9898C0;
     color: #fff;
-    font-size: 32px;
+    font-size: 26px;
     text-transform: uppercase;
     font-weight: 400;
     padding-left: 50px;
@@ -1152,7 +1157,7 @@ h1, h2, h3, h4, h5, h6 {
         bottom: 0;
         height: 2px;
         width: 30px;
-        background: #B3B3DB; }
+        background: #9898C0; }
   #qbootstrap-press .qbootstrap-press-item .qbootstrap-press-img {
     position: absolute;
     right: 0;
@@ -1173,7 +1178,7 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
   text-decoration: none; }
   .qbootstrap-nav-toggle.active i::before, .qbootstrap-nav-toggle.active i::after {
-    background: #B3B3DB; }
+    background: #9898C0; }
   .qbootstrap-nav-toggle:hover, .qbootstrap-nav-toggle:focus, .qbootstrap-nav-toggle:active {
     outline: none;
     border-bottom: none !important; }
@@ -1185,11 +1190,11 @@ h1, h2, h3, h4, h5, h6 {
     *display: inline;
     width: 25px;
     height: 3px;
-    color: #B3B3DB;
+    color: #9898C0;
     font: bold 14px/.4 Helvetica;
     text-transform: uppercase;
     text-indent: -55px;
-    background: #B3B3DB;
+    background: #9898C0;
     -webkit-transition: all .2s ease-out;
     -o-transition: all .2s ease-out;
     transition: all .2s ease-out; }
@@ -1197,7 +1202,7 @@ h1, h2, h3, h4, h5, h6 {
       content: '';
       width: 25px;
       height: 3px;
-      background: #B3B3DB;
+      background: #9898C0;
       position: absolute;
       left: 0;
       -webkit-transition: 0.2s;
@@ -1286,14 +1291,14 @@ h1, h2, h3, h4, h5, h6 {
   -o-transition: 0.3s;
   transition: 0.3s; }
   .btn.btn-primary {
-    background: #B3B3DB;
+    background: #9898C0;
     color: #fff;
     border: none !important;
     border: 2px solid transparent !important; }
     .btn.btn-primary:hover, .btn.btn-primary:active, .btn.btn-primary:focus {
       -webkit-box-shadow: none;
       box-shadow: none;
-      background: #B3B3DB; }
+      background: #9898C0; }
   .btn:hover, .btn:active, .btn:focus {
     background: #393e46 !important;
     color: #fff;
@@ -1325,10 +1330,10 @@ h1, h2, h3, h4, h5, h6 {
         text-decoration: none;
         border-bottom: none; }
       .social li a.social-box {
-        background: #B3B3DB;
+        background: #9898C0;
         color: #fff; }
       .social li a.social-circle {
-        background: #B3B3DB;
+        background: #9898C0;
         color: #fff;
         -webkit-border-radius: 50%;
         -moz-border-radius: 50%;
@@ -1337,10 +1342,10 @@ h1, h2, h3, h4, h5, h6 {
       .social li a:hover {
         background: #393e46 !important; }
   .social.social-box a {
-    background: #B3B3DB;
+    background: #9898C0;
     color: #fff; }
   .social.social-circle a {
-    background: #B3B3DB;
+    background: #9898C0;
     color: #fff;
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
@@ -1387,7 +1392,7 @@ h1, h2, h3, h4, h5, h6 {
     outline: none;
     -webkit-box-shadow: none;
     box-shadow: none;
-    border-color: #B3B3DB; }
+    border-color: #9898C0; }
 
 .js .animate-box {
   opacity: 0; }
