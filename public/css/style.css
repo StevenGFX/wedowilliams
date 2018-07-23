@@ -1,4 +1,10 @@
 @font-face {
+  font-family: 'DKPisang';
+  src: url("fonts/pisang/DKPisang.woff2") format("woff2"), url("fonts/pisang/DKPisang.woff") format("woff");
+  font-weight: normal;
+  font-style: normal; }
+
+@font-face {
   font-family: 'icomoon';
   src: url("../fonts/icomoon/icomoon.eot?srf3rx");
   src: url("../fonts/icomoon/icomoon.eot?srf3rx#iefix") format("embedded-opentype"), url("../fonts/icomoon/icomoon.ttf?srf3rx") format("truetype"), url("../fonts/icomoon/icomoon.woff?srf3rx") format("woff"), url("../fonts/icomoon/icomoon.svg?srf3rx#icomoon") format("svg");
@@ -12,7 +18,7 @@
 *
 * ======================================================= */
 body {
-  font-family: "Source Sans Pro", Arial, sans-serif;
+  font-family: "DKPisang", sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 1.8;
@@ -90,7 +96,7 @@ h1, h2, h3, h4, h5, h6 {
     padding-bottom: 0;
     margin-bottom: 0; }
   #qbootstrap-header #navbar li a {
-    font-family: "Source Sans Pro", Arial, sans-serif;
+    font-family: "DKPisang", sans-serif;
     color: rgba(255, 255, 255, 0.5);
     position: relative; }
     #qbootstrap-header #navbar li a span {
@@ -307,7 +313,7 @@ h1, h2, h3, h4, h5, h6 {
     .qbootstrap-cover .display-tc .holder,
     .video-hero .display-tc .holder {
       color: #fff;
-      font-family: "Source Sans Pro", Arial, sans-serif;
+      font-family: "DKPisang", sans-serif;
       font-size: 18px;
       text-transform: uppercase;
       letter-spacing: 10px; }
@@ -437,7 +443,7 @@ h1, h2, h3, h4, h5, h6 {
               font-size: 30px; } }
         #qbootstrap-slider-hero .flexslider .slider-text > .slider-text-inner .holder {
           color: #fff;
-          font-family: "Source Sans Pro", Arial, sans-serif;
+          font-family: "DKPisang", sans-serif;
           font-size: 18px;
           text-transform: uppercase;
           letter-spacing: 10px;
@@ -471,7 +477,7 @@ h1, h2, h3, h4, h5, h6 {
           font-size: 20px;
           line-height: 1.5;
           margin-bottom: 40px;
-          font-family: "Source Sans Pro", Arial, sans-serif; }
+          font-family: "DKPisang", sans-serif; }
           #qbootstrap-slider-hero .flexslider .slider-text > .slider-text-inner h2 a {
             color: rgba(255, 255, 255, 0.5); }
         #qbootstrap-slider-hero .flexslider .slider-text > .slider-text-inner .date {
@@ -576,7 +582,7 @@ h1, h2, h3, h4, h5, h6 {
     #qbootstrap-countdown .countdown small {
       display: block;
       font-size: 14px;
-      font-family: "Source Sans Pro", Arial, sans-serif;
+      font-family: "DKPisang", sans-serif;
       letter-spacing: 10px;
       text-transform: uppercase; }
   #qbootstrap-countdown .display-over {
