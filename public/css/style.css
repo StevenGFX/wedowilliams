@@ -4,6 +4,11 @@
   font-weight: normal;
   font-style: normal; }
 
+.your-style {
+  font-family: 'DKPisang';
+  font-weight: normal;
+  font-style: normal; }
+
 @font-face {
   font-family: 'icomoon';
   src: url("../fonts/icomoon/icomoon.eot?srf3rx");
