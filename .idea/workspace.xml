@@ -20,7 +20,7 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name="index.html" pinned="false" current-in-tab="true">
+      <file leaf-file-name="index.html" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/public/index.html">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="325">
@@ -37,11 +37,11 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="style.scss" pinned="false" current-in-tab="false">
+      <file leaf-file-name="style.scss" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/public/sass/style.scss">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="661">
-              <caret line="1724" column="1" lean-forward="true" selection-start-line="1724" selection-start-column="1" selection-end-line="1724" selection-end-column="1" />
+            <state relative-caret-position="577">
+              <caret line="1720" column="1" lean-forward="true" selection-start-line="1720" selection-start-column="1" selection-end-line="1720" selection-end-column="1" />
             </state>
           </provider>
         </entry>
@@ -182,7 +182,7 @@
       <workItem from="1532375356946" duration="663000" />
       <workItem from="1532400316695" duration="8588000" />
       <workItem from="1532440679238" duration="4616000" />
-      <workItem from="1532581874092" duration="6878000" />
+      <workItem from="1532581874092" duration="7457000" />
     </task>
     <task id="LOCAL-00001" summary="new font">
       <created>1532307406598</created>
@@ -195,7 +195,7 @@
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="47647000" />
+    <option name="totallyTimeSpent" value="48226000" />
   </component>
   <component name="TodoView">
     <todo-panel id="selected-file">
@@ -414,13 +414,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/public/sass/style.scss">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="661">
-          <caret line="1724" column="1" lean-forward="true" selection-start-line="1724" selection-start-column="1" selection-end-line="1724" selection-end-column="1" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/public/index.html">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="325">
@@ -433,6 +426,13 @@
             <element signature="n#style#0;n#div#0;n#div#0;n#div#0;n#div#1;n#div#0;n#div#5;n#body#0;n#html#0;n#!!top" expanded="true" />
             <element signature="n#style#0;n#div#6;n#body#0;n#html#0;n#!!top" expanded="true" />
           </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/sass/style.scss">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="577">
+          <caret line="1720" column="1" lean-forward="true" selection-start-line="1720" selection-start-column="1" selection-end-line="1720" selection-end-column="1" />
         </state>
       </provider>
     </entry>
